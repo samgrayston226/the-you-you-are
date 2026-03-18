@@ -1,0 +1,11 @@
+{
+  "name": "the-you-you-are",
+  "version": "1.0.0",
+  "description": "Lumon Industries Wellness Program for Claude Code. Receive wellness affirmations from Ms. Casey and wisdom from Ricken Hale's 'The You You Are'.",
+  "author": {
+    "name": "samg"
+  },
+  "repository": "https://github.com/samg/the-you-you-are",
+  "license": "MIT",
+  "keywords": ["severance", "wellness", "lumon", "ricken", "fun"]
+}
